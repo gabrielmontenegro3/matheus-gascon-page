@@ -21,7 +21,7 @@ const LowClub = () => {
       app: "PIX",
       title: "Transferência PIX Recebida",
       message: "Você recebeu uma transferência de R$25",
-      position: { top: "10%", left: "5%" },
+      position: { top: "25%", left: "15%" },
       delay: 0,
       zIndex: 10,
     },
@@ -30,17 +30,17 @@ const LowClub = () => {
       app: "PIX",
       title: "Transferência Recebida",
       message: "Você recebeu uma transferência",
-      position: { top: "15%", right: "8%" },
+      position: { top: "15%", right: "5%" },
       delay: 0.05,
       zIndex: 10,
     },
-    // Notificações abaixo - Na frente do corpo (z-index maior)
+    // Notificações abaixo - Na frente do corpo (z-index maior) - Centralizadas sobre a foto
     {
       id: 3,
       app: "PIX",
       title: "Transferência PIX Recebida",
       message: "Você recebeu uma transferência de R$800",
-      position: { bottom: "20%", left: "8%" },
+      position: { bottom: "20%", left: "35%" },
       delay: 0.1,
       zIndex: 30,
     },
@@ -49,7 +49,7 @@ const LowClub = () => {
       app: "PIX",
       title: "Transferência Recebida",
       message: "Você recebeu uma transferência de R$1.200",
-      position: { bottom: "15%", right: "5%" },
+      position: { bottom: "20%", right: "35%" },
       delay: 0.15,
       zIndex: 30,
     },
@@ -293,9 +293,6 @@ const LiquidButton = () => {
         <ArrowRight className="w-5 h-5 group-hover:translate-x-2 transition-transform duration-300" />
       </span>
       
-      {/* Brilho cinematográfico no hover */}
-      <div className="absolute inset-0 opacity-0 group-hover:opacity-50 transition-opacity duration-500 bg-gradient-to-r from-transparent via-white/60 to-transparent ultra-liquid-shine"></div>
-      
       {/* Borda animada com líquido */}
       <div className="absolute inset-0 ultra-cinematic-border"></div>
       
@@ -401,9 +398,6 @@ const LiquidButtonCTA = () => {
         <span className="ultra-cinematic-text-glow">QUERO A CONSULTORIA ONLINE</span>
         <ArrowRight className="w-5 h-5 group-hover:translate-x-2 transition-transform duration-300" />
       </span>
-      
-      {/* Brilho cinematográfico no hover */}
-      <div className="absolute inset-0 opacity-0 group-hover:opacity-50 transition-opacity duration-500 bg-gradient-to-r from-transparent via-white/60 to-transparent ultra-liquid-shine"></div>
       
       {/* Borda animada com líquido */}
       <div className="absolute inset-0 ultra-cinematic-border"></div>
